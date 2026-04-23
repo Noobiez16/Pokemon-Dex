@@ -1,3 +1,19 @@
+# 🎨 Pokemon Dex
+
+A premium, interactive 3D Pokemon Encyclopedia featuring a glassmorphism UI and real-time 3D models.
+
+## 📸 Previews
+
+<p align="center">
+  <img src="./previews/Preview01.png" width="32%" />
+  <img src="./previews/Preview02.png" width="32%" />
+  <img src="./previews/Preview03.png" width="32%" />
+</p>
+
+## ✨ Features
+
+-   **3D Interactive Models**: Powered by Three.js and React Three Fiber.
+-   **Modern UI/UX**:
     -   **Glassmorphism UI**: Premium, translucent interface design.
     -   **Neon Accents**: Cyber-inspired glowing elements.
 -   **Complete Database**:
