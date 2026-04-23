@@ -8,7 +8,7 @@
 -   **Zoom & Control**: Interactive camera controls (Zoom In/Out, Rotate).
 ## ⚠️ Warning
 
-This project is a work in progress and might contain visual errors or bugs.
+This is a left project, not a finished one, and it might contain visual errors or bugs.
 
 ## 🛠️ Tech Stack
 
